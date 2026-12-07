@@ -1,0 +1,60 @@
+name: Guia de deportes
+
+on:
+  schedule:
+    - cron: "20 */6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: guia
+  cancel-in-progress: false
+
+jobs:
+  grab:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Descargar el grabber de iptv-org/epg
+        uses: actions/checkout@v4
+        with:
+          repository: iptv-org/epg
+          ref: e0acda652b2a24d21df2f1fc7ec6eb71f739be15
+          path: grabber
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: grabber/package-lock.json
+
+      - name: Instalar dependencias
+        working-directory: grabber
+        run: npm ci --no-audit --no-fund
+
+      - name: Generar la guia (2 dias)
+        working-directory: grabber
+        run: npm run grab --- --channels=../channels.xml --output=../deportes.tmp.xml --days=2 --maxConnections=2
+
+      - name: Validar y publicar
+        run: |
+          n=$(grep -c "<programme" deportes.tmp.xml || true)
+          echo "Programas: $n"
+          if [ "${n:-0}" -lt 50 ]; then
+            echo "Muy pocos programas; se conserva la guia anterior."
+            exit 1
+          fi
+          mv deportes.tmp.xml deportes.xml
+          git config user.name "github-actions[bot]"
+          git config user.email "41898273+github-actions[bot]@users.noreply.github.com"
+          git add deportes.xml
+          if git diff --cached --quiet; then
+            echo "Sin cambios."
+          else
+            git commit -m "Guia actualizada $(date -u +%Y-%m-%dT%H:%MZ)"
+            git push
+          fi

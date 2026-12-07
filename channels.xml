@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<channels>
+  <channel site="tv.movistar.com.pe" site_id="lch2775" lang="es" xmltv_id="espn.pe">ESPN</channel>
+  <channel site="tv.movistar.com.pe" site_id="lch3952" lang="es" xmltv_id="espn2.pe">ESPN 2</channel>
+  <channel site="tv.movistar.com.pe" site_id="lch2776" lang="es" xmltv_id="espn3.pe">ESPN 3</channel>
+  <channel site="tv.movistar.com.pe" site_id="lch2813" lang="es" xmltv_id="espn4.pe">ESPN 4</channel>
+  <channel site="tv.movistar.com.pe" site_id="lch2339" lang="es" xmltv_id="espn5.pe">ESPN 5</channel>
+  <channel site="tv.movistar.com.pe" site_id="lch2341" lang="es" xmltv_id="espn6.pe">ESPN 6</channel>
+  <channel site="tv.movistar.com.pe" site_id="lch2340" lang="es" xmltv_id="espn7.pe">ESPN 7</channel>
+  <channel site="tv.movistar.com.pe" site_id="lch3298" lang="es" xmltv_id="movistar-deportes.pe">Movistar Deportes</channel>
+  <channel site="tv.movistar.com.pe" site_id="lch7217" lang="es" xmltv_id="liga1.pe">Liga 1</channel>
+  <channel site="tv.movistar.com.pe" site_id="lch7216" lang="es" xmltv_id="liga1-max.pe">Liga 1 MAX</channel>
+  <channel site="tv.movistar.com.pe" site_id="lch5607" lang="es" xmltv_id="px-sports.pe">PX Sports</channel>
+  <channel site="mi.tv" site_id="pe#tyc-sports" lang="es" xmltv_id="tyc-sports.pe">TyC Sports</channel>
+</channels>
