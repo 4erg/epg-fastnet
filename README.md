@@ -1,13 +1,13 @@
-# Guía de deportes para Fastnet
+# Guía EPG para Fastnet
 
-Archivo XMLTV con la programación de 12 canales deportivos de Perú, generado cada 6 horas por GitHub Actions con [iptv-org/epg](https://github.com/iptv-org/epg).
+Archivo XMLTV con la programación de 96 canales del servicio Fastnet, generado cada 6 horas por GitHub Actions con [iptv-org/epg](https://github.com/iptv-org/epg).
 
 URL para el panel:
 
 ```
-https://raw.githubusercontent.com/4erg/epg-fastnet/main/deportes.xml
+https://raw.githubusercontent.com/4erg/epg-fastnet/main/guia.xml
 ```
 
-Canales: ESPN 1 al 7, Movistar Deportes, Liga 1, Liga 1 MAX y PX Sports (fuente: tv.movistar.com.pe), y TyC Sports (fuente: mi.tv).
+Fuentes: tv.movistar.com.pe, mi.tv (Perú) y programacion.tcc.com.uy (HBO, Discovery Turbo/Theater/World, E!, Food Network y Kanal D).
 
-Para agregar un canal, añade una línea en `channels.xml` y ejecuta la acción "Guia de deportes" desde la pestaña Actions.
+Para agregar un canal, añade una línea en `channels.xml` y ejecuta la acción "Guia EPG" desde la pestaña Actions. Si la guía sale con menos de 2000 programas, se conserva la anterior.

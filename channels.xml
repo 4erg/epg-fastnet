@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <channels>
+  <!-- Deportes -->
   <channel site="tv.movistar.com.pe" site_id="lch2775" lang="es" xmltv_id="espn.pe">ESPN</channel>
   <channel site="tv.movistar.com.pe" site_id="lch3952" lang="es" xmltv_id="espn2.pe">ESPN 2</channel>
   <channel site="tv.movistar.com.pe" site_id="lch2776" lang="es" xmltv_id="espn3.pe">ESPN 3</channel>
@@ -12,4 +13,89 @@
   <channel site="tv.movistar.com.pe" site_id="lch7216" lang="es" xmltv_id="liga1-max.pe">Liga 1 MAX</channel>
   <channel site="tv.movistar.com.pe" site_id="lch5607" lang="es" xmltv_id="px-sports.pe">PX Sports</channel>
   <channel site="mi.tv" site_id="pe#tyc-sports" lang="es" xmltv_id="tyc-sports.pe">TyC Sports</channel>
+  <!-- Resto de canales -->
+  <channel site="mi.tv" site_id="pe#a-e-mundo" lang="es" xmltv_id="aye.pe">A&amp;E HD</channel>
+  <channel site="mi.tv" site_id="pe#amc" lang="es" xmltv_id="amc.pe">AMC HD</channel>
+  <channel site="mi.tv" site_id="pe#animal-planet" lang="es" xmltv_id="animal-planet.pe">ANIMAL PLANET HD</channel>
+  <channel site="mi.tv" site_id="pe#axn" lang="es" xmltv_id="axn.pe">AXN HD</channel>
+  <channel site="mi.tv" site_id="pe#az-corazon" lang="es" xmltv_id="az-corazon.pe">AZ CORAZON HD</channel>
+  <channel site="tv.movistar.com.pe" site_id="lch2491" lang="es" xmltv_id="baby-tv.pe">BABY TV HD</channel>
+  <channel site="tv.movistar.com.pe" site_id="lch2318" lang="es" xmltv_id="canal-n.pe">CANAL N HD</channel>
+  <channel site="tv.movistar.com.pe" site_id="lch2284" lang="es" xmltv_id="cartoom-netword.pe">CARTOOM NETWORD HD</channel>
+  <channel site="mi.tv" site_id="pe#chilevision" lang="es" xmltv_id="chilevision.pe">CHILEVISION HD</channel>
+  <channel site="tv.movistar.com.pe" site_id="lch2249" lang="es" xmltv_id="cinecanal.pe">CINECANAL HD</channel>
+  <channel site="mi.tv" site_id="pe#cinemax" lang="es" xmltv_id="cinemax.pe">CINEMAX HD</channel>
+  <channel site="mi.tv" site_id="pe#citytv" lang="es" xmltv_id="city-tv.pe">CITY TV HD</channel>
+  <channel site="tv.movistar.com.pe" site_id="lch5623" lang="es" xmltv_id="clover-channel.pe">CLOVER CHANNEL HD</channel>
+  <channel site="mi.tv" site_id="pe#cnn-en-espanol" lang="es" xmltv_id="cnn-espanol.pe">CNN ESPAÑOL HD</channel>
+  <channel site="tv.movistar.com.pe" site_id="lch2328" lang="es" xmltv_id="comedy-central.pe">COMEDY CENTRAL HD</channel>
+  <channel site="tv.movistar.com.pe" site_id="lch2400" lang="es" xmltv_id="congresotv.pe">CONGRESOTV HD</channel>
+  <channel site="mi.tv" site_id="pe#discovery-channel" lang="es" xmltv_id="discovery-channel.pe">DISCOVERY CHANNEL HD</channel>
+  <channel site="tv.movistar.com.pe" site_id="lch2278" lang="es" xmltv_id="discovery-home-healt.pe">DISCOVERY HOME HEALT HD</channel>
+  <channel site="mi.tv" site_id="pe#discovery-kids" lang="es" xmltv_id="discovery-kids.pe">DISCOVERY KIDS HD</channel>
+  <channel site="programacion.tcc.com.uy" site_id="293" lang="es" xmltv_id="discovery-theater.pe">DISCOVERY THEATER HD</channel>
+  <channel site="programacion.tcc.com.uy" site_id="294" lang="es" xmltv_id="discovery-turbo.pe">DISCOVERY TURBO</channel>
+  <channel site="programacion.tcc.com.uy" site_id="396" lang="es" xmltv_id="discovery-world.pe">DISCOVERY WORLD HD</channel>
+  <channel site="tv.movistar.com.pe" site_id="lch5606" lang="es" xmltv_id="disney-channel.pe">DISNEY CHANNEL HD</channel>
+  <channel site="tv.movistar.com.pe" site_id="lch2291" lang="es" xmltv_id="disney-junior.pe">DISNEY JUNIOR HD</channel>
+  <channel site="mi.tv" site_id="pe#distrito-comedia" lang="es" xmltv_id="distrito-comedia.pe">DISTRITO COMEDIA HD</channel>
+  <channel site="mi.tv" site_id="pe#de-pelicula" lang="es" xmltv_id="dpelicula.pe">DPELICULA HD</channel>
+  <channel site="tv.movistar.com.pe" site_id="lch2382" lang="es" xmltv_id="dw.pe">DW HD</channel>
+  <channel site="programacion.tcc.com.uy" site_id="319" lang="es" xmltv_id="e.pe">E! HD</channel>
+  <channel site="tv.movistar.com.pe" site_id="lch2311" lang="es" xmltv_id="enlace.pe">ENLACE HD</channel>
+  <channel site="mi.tv" site_id="pe#eurochannel" lang="es" xmltv_id="eurochanel.pe">EUROCHANEL HD</channel>
+  <channel site="mi.tv" site_id="pe#ewtn" lang="es" xmltv_id="ewtn.pe">EWTN HD</channel>
+  <channel site="tv.movistar.com.pe" site_id="lch5594" lang="es" xmltv_id="exitosa.pe">EXITOSA HD</channel>
+  <channel site="programacion.tcc.com.uy" site_id="321" lang="es" xmltv_id="food-networdk.pe">FOOD NETWORDK HD</channel>
+  <channel site="tv.movistar.com.pe" site_id="lch5608" lang="es" xmltv_id="france-24.pe">FRANCE 24 HD</channel>
+  <channel site="tv.movistar.com.pe" site_id="lch2232" lang="es" xmltv_id="fx.pe">FX HD</channel>
+  <channel site="mi.tv" site_id="pe#golden-edge" lang="es" xmltv_id="golden-edge.pe">GOLDEN EDGE HD</channel>
+  <channel site="mi.tv" site_id="pe#golden" lang="es" xmltv_id="golden.pe">GOLDEN HD</channel>
+  <channel site="mi.tv" site_id="pe#el-gourmet" lang="es" xmltv_id="gourmet.pe">GOURMET HD</channel>
+  <channel site="programacion.tcc.com.uy" site_id="197" lang="es" xmltv_id="hbo-2.pe">HBO 2 HD</channel>
+  <channel site="programacion.tcc.com.uy" site_id="399" lang="es" xmltv_id="hbo-family.pe">HBO FAMILY HD</channel>
+  <channel site="programacion.tcc.com.uy" site_id="263" lang="es" xmltv_id="hbo.pe">HBO HD</channel>
+  <channel site="programacion.tcc.com.uy" site_id="402" lang="es" xmltv_id="hbo-pop.pe">HBO POP HD</channel>
+  <channel site="programacion.tcc.com.uy" site_id="198" lang="es" xmltv_id="hbo-signature.pe">HBO SIGNATURE</channel>
+  <channel site="programacion.tcc.com.uy" site_id="401" lang="es" xmltv_id="hbo-xtreme.pe">HBO XTREME HD</channel>
+  <channel site="programacion.tcc.com.uy" site_id="272" lang="es" xmltv_id="hbo-plus.pe">HBO+ HD</channel>
+  <channel site="mi.tv" site_id="pe#history" lang="es" xmltv_id="history.pe">HISTORY</channel>
+  <channel site="mi.tv" site_id="pe#h2" lang="es" xmltv_id="history-2.pe">HISTORY 2</channel>
+  <channel site="mi.tv" site_id="pe#discovery-id" lang="es" xmltv_id="investigacion-discovery.pe">INVESTIGACION DISCOVERY HD</channel>
+  <channel site="tv.movistar.com.pe" site_id="lch6469" lang="es" xmltv_id="ipe.pe">IPE HD</channel>
+  <channel site="tv.movistar.com.pe" site_id="lch3753" lang="es" xmltv_id="juntos.pe">JUNTOS HD</channel>
+  <channel site="tv.movistar.com.pe" site_id="lch5609" lang="es" xmltv_id="justicia-tv.pe">JUSTICIA TV HD</channel>
+  <channel site="programacion.tcc.com.uy" site_id="691" lang="es" xmltv_id="kanal-d-drama.pe">KANAL D DRAMA HD</channel>
+  <channel site="tv.movistar.com.pe" site_id="lch2218" lang="es" xmltv_id="la-tele.pe">LA TELE HD</channel>
+  <channel site="tv.movistar.com.pe" site_id="lch6517" lang="es" xmltv_id="las-estrellas.pe">LAS ESTRELLAS HD</channel>
+  <channel site="mi.tv" site_id="pe#lifetime" lang="es" xmltv_id="lifetime.pe">LIFETIME HD</channel>
+  <channel site="tv.movistar.com.pe" site_id="lch5703" lang="es" xmltv_id="love-nature.pe">LOVE NATURE HD</channel>
+  <channel site="mi.tv" site_id="pe#national-geographic" lang="es" xmltv_id="national-geographic.pe">NATIONAL GEOGRAPHIC HD</channel>
+  <channel site="tv.movistar.com.pe" site_id="lch7205" lang="es" xmltv_id="nick-jr.pe">NICK JR HD</channel>
+  <channel site="tv.movistar.com.pe" site_id="lch2288" lang="es" xmltv_id="nickelodeon.pe">NICKELODEON HD</channel>
+  <channel site="tv.movistar.com.pe" site_id="lch6476" lang="es" xmltv_id="nuevo-tiempo.pe">NUEVO TIEMPO HD</channel>
+  <channel site="tv.movistar.com.pe" site_id="lch5701" lang="es" xmltv_id="pasiones.pe">PASIONES HD</channel>
+  <channel site="tv.movistar.com.pe" site_id="lch7110" lang="es" xmltv_id="pbo.pe">PBO HD</channel>
+  <channel site="tv.movistar.com.pe" site_id="lch2389" lang="es" xmltv_id="playboy.pe">PLAYBOY HD</channel>
+  <channel site="tv.movistar.com.pe" site_id="lch7115" lang="es" xmltv_id="plim-plim.pe">PLIM PLIM HD</channel>
+  <channel site="tv.movistar.com.pe" site_id="lch2459" lang="es" xmltv_id="rpp.pe">RPP HD</channel>
+  <channel site="mi.tv" site_id="pe#rumba-tv" lang="es" xmltv_id="rumba-tv.pe">RUMBA TV HD</channel>
+  <channel site="mi.tv" site_id="pe#sony" lang="es" xmltv_id="sony-channel.pe">SONY CHANNEL HD</channel>
+  <channel site="tv.movistar.com.pe" site_id="lch2239" lang="es" xmltv_id="space.pe">SPACE HD</channel>
+  <channel site="tv.movistar.com.pe" site_id="lch2227" lang="es" xmltv_id="star-channel.pe">STAR CHANNEL HD</channel>
+  <channel site="tv.movistar.com.pe" site_id="lch5700" lang="es" xmltv_id="star-tve.pe">STAR TVE HD</channel>
+  <channel site="tv.movistar.com.pe" site_id="lch2245" lang="es" xmltv_id="studio-universal.pe">STUDIO UNIVERSAL HD</channel>
+  <channel site="tv.movistar.com.pe" site_id="lch2378" lang="es" xmltv_id="tele-sur.pe">TELE SUR HD</channel>
+  <channel site="mi.tv" site_id="pe#telenostalgia" lang="es" xmltv_id="telenostalgia.pe">TELENOSTALGIA HD</channel>
+  <channel site="tv.movistar.com.pe" site_id="lch6518" lang="es" xmltv_id="tl-novelas.pe">TL NOVELAS HD</channel>
+  <channel site="tv.movistar.com.pe" site_id="lch2221" lang="es" xmltv_id="tnt.pe">TNT HD</channel>
+  <channel site="tv.movistar.com.pe" site_id="lch2222" lang="es" xmltv_id="tnt-series.pe">TNT SERIES HD</channel>
+  <channel site="tv.movistar.com.pe" site_id="lch7161" lang="es" xmltv_id="trivu.pe">TRIVU HD</channel>
+  <channel site="mi.tv" site_id="pe#tv-agro" lang="es" xmltv_id="tv-agro.pe">TV AGRO HD</channel>
+  <channel site="tv.movistar.com.pe" site_id="lch5621" lang="es" xmltv_id="tvn.pe">TVN HD</channel>
+  <channel site="mi.tv" site_id="pe#universal-channel" lang="es" xmltv_id="universal-tv.pe">UNIVERSAL TV HD</channel>
+  <channel site="tv.movistar.com.pe" site_id="lch2390" lang="es" xmltv_id="venus.pe">VENUS HD</channel>
+  <channel site="tv.movistar.com.pe" site_id="lch5704" lang="es" xmltv_id="via-x-esports.pe">VIA X ESPORTS HD</channel>
+  <channel site="tv.movistar.com.pe" site_id="lch6470" lang="es" xmltv_id="viva-tv.pe">VIVA TV</channel>
+  <channel site="tv.movistar.com.pe" site_id="lch2226" lang="es" xmltv_id="warner.pe">WARNER HD</channel>
 </channels>
